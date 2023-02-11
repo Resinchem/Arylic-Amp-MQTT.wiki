@@ -1,7 +1,5 @@
 ## Overview and Prerequisites
 
-**The wiki is currently being uploaded and will be available shortly - please check back.
-
 ### Overview
 Before beginning, please understand that this application was developed for a particular board revision and firmware version of the Arylic Up2Stream Amp 2.0.  While it may work with other boards and/or firmware releases this have not been tested.  It is likely that the code may need to be modified for other board versions and/or firmware versions.  The firmware used was the latest firmware available at the time of release.
 
